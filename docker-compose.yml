@@ -1,0 +1,19 @@
+# Local MongoDB for Cummins ZeroScale (Tier 1 — clone and run)
+services:
+  mongodb:
+    image: mongo:7
+    container_name: zeroscale-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - zeroscale_mongo_data:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+
+volumes:
+  zeroscale_mongo_data:

@@ -1,0 +1,23 @@
+{
+  "name": "cummins-zeroscale",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AIOps self-healing platform — monorepo scripts",
+  "dependencies": {
+    "dotenv": "^17.4.1",
+    "mongodb": "^7.1.1"
+  },
+  "scripts": {
+    "setup": "bash scripts/setup.sh",
+    "mongo:up": "docker compose up -d",
+    "mongo:down": "docker compose down",
+    "seed": "node scripts/seed-mongo.js",
+    "simulator": "cd services/cummins-ai-pipeline && .venv/bin/python ../../scripts/telemetry-simulator.py",
+    "pipeline": "cd services/cummins-ai-pipeline && .venv/bin/python -m uvicorn api_server:app --host 0.0.0.0 --port 8000",
+    "dashboard": "cd apps/cummins-dashboard && npm run dev",
+    "backend": "cd apps/Cummins-Software-hackathon-app/backend && node server.js",
+    "frontend": "cd apps/Cummins-Software-hackathon-app/frontend && npm start",
+    "start": "bash scripts/start-all.sh",
+    "stop": "bash scripts/stop-all.sh"
+  }
+}

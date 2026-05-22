@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Environment & secrets — never commit
+.env
+.env.*
+!.env.example
+*.pem
+
+# Build outputs
+build/
+dist/
+out/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+
+# Logs & OS
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Vercel / deployment
+.vercel
+
+# Coverage
+coverage/
+
+# Local runtime
+.pids/
+
+# Optional: large export snapshots (uncomment if you prefer not to track)
+# services/cummins-ai-pipeline/issues_export.json
