@@ -1,4 +1,4 @@
-# Cummins ZeroScale — AIOps Self-Healing Platform
+# Cummins ScaleZero — AIOps Self-Healing Platform
 
 **Clone → setup → start → full stack runs on your PC** (MongoDB in Docker, mock AI worker, no API keys required).
 
